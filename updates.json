@@ -2,7 +2,7 @@
   {
     "DATE": "2026-12-28",
     "Title": "Fixes",
-    "Bio": "Removed fall damage as some areas require you to fall long distances to access. Made upstairs automatic doors smoother in the facility. Fixed bugs with keys not properly returning to keybox and also fixed bugs with the dimension portal under the house. Added more dimensions. Fixed gas trap getting stuck on.  "
+    "Bio": "Removed fall damage as some areas require you to fall long distances to access. Changed house alarm. Made upstairs automatic doors smoother in the facility. Fixed bugs with keys not properly returning to keybox and also fixed bugs with the dimension portal under the house. Added more dimensions. Fixed gas trap getting stuck on.  "
   },
   {
     "DATE": "2026-12-16T06:00:00.000Z",
