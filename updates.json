@@ -1,5 +1,10 @@
 [
   {
+    "DATE": "2026-12-28",
+    "Title": "Fixes",
+    "Bio": "Removed fall damage as some areas require you to fall long distances to access. Made upstairs automatic doors smoother in the facility. Fixed bugs with keys not properly returning to keybox and also fixed bugs with the dimension portal under the house. Added more dimensions. Fixed gas trap getting stuck on.  "
+  }
+  {
     "DATE": "2026-12-16T06:00:00.000Z",
     "Title": "Bug Patches",
     "Bio": "So after about a year I decited to patch some stuff. Smoke no longer comes out of the garage pathway near the main house, Fixed the Update Detector reflecting on the new api change, Fixed a few errors posting on client endlessly, Replaced the Police SUV's in underground garage, hope you enjoy! oh and Happy Holidays!"
