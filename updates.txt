@@ -1,4 +1,4 @@
-Date: 2027-01-01
+DATE: 2027-01-01
 Title: New Train System
 Bio:
 Added a new train into the game that is on a rail. A monorail system that goes around the maps stopping at areas and letting people on and off. Still is a work in progress as some areas it still sometimes clips into and its still slightly buggy.
